@@ -1631,12 +1631,12 @@
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
   },
-   {
-    "recordId": "aaryanaper-crispr-grna-finder",
-    "projectName": "CRISPR gRNA Finder",
-    "demoUrl": "https://huggingface.co/spaces/aaryanaper/crispr-grna-generator",
-    "codeUrl": "https://github.com/aaryanaper/crispr-grna-generator",
-    "githubUsername": "aaryanaper",
-    "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
+  {
+  "recordId": "aaryanaper-crispr-grna-finder",
+  "projectName": "CRISPR gRNA Finder",
+  "demoUrl": "https://crispr-grna-generator.onrender.com",
+  "codeUrl": "https://github.com/aaryanaper/crispr-grna-generator",
+  "githubUsername": "aaryanaper",
+  "imageSrc": "/gallery/placeholder.svg"
   }
 ]
